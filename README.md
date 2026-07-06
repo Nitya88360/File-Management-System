@@ -1,6 +1,6 @@
 # 🗂️ File Organizer - DESTINII
 
-Hi there! I'm Priyanshu Chourasiya, and this is **DESTINII** — a Python-based desktop app that automatically organizes files in a folder based on their types. This project helped me explore file handling, GUI development using Tkinter
+Hi there! I'm Nitya Tiwari, and this is **DESTINII** — a Python-based desktop app that automatically organizes files in a folder based on their types. This project helped me explore file handling, GUI development using Tkinter
 
 ---
 
